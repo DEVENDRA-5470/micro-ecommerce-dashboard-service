@@ -1,13 +1,13 @@
   # docker-compose.yml
   services:
     dashboard:
-      image: deviliam/ecommerce-dashboard:1.0
+      image: deviliam/ecommerce-dashboard:1.2
       container_name: ecommerce-dashboard
       ports:
-        - "80:80"
+        - "8080:80"
       environment:
-        USER_HOST: 10.0.7.108
-        PROFILE_HOST: 10.0.0.254
+        USER_HOST: host.docker.internal
+        PROFILE_HOST: host.docker.internal
         PRODUCT_HOST: localhost
         CART_HOST: localhost
         ORDER_HOST: localhost
